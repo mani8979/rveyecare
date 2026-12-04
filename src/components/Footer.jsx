@@ -7,10 +7,7 @@ import {
   Clock, 
   ArrowRight, 
   ShieldCheck, 
-  Facebook, 
   Instagram, 
-  Linkedin, 
-  Youtube,
   AlertCircle
 } from 'lucide-react';
 import Logo from './Logo';
@@ -54,27 +51,22 @@ export default function Footer() {
               </div>
             </div>
 
-            {/* Social Icons */}
+            {/* Social Icon */}
             <div className="mt-6">
               <span className="text-xs uppercase tracking-wider text-gray-400 font-bold block mb-3">
                 Connect With Us
               </span>
               <div className="flex items-center gap-2.5">
-                {[
-                  { name: 'Facebook', icon: Facebook, href: '#facebook' },
-                  { name: 'Instagram', icon: Instagram, href: '#instagram' },
-                  { name: 'YouTube', icon: Youtube, href: '#youtube' },
-                  { name: 'LinkedIn', icon: Linkedin, href: '#linkedin' }
-                ].map((s) => (
-                  <a
-                    key={s.name}
-                    href={s.href}
-                    className="w-9 h-9 rounded-lg bg-white/10 hover:bg-[#F36B16] text-white flex items-center justify-center transition-all duration-200"
-                    aria-label={s.name}
-                  >
-                    <s.icon size={17} />
-                  </a>
-                ))}
+                <a
+                  href="https://www.instagram.com/rvsuperspecialityeyecare/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-white/10 hover:bg-[#F36B16] text-white text-xs font-semibold transition-all duration-200"
+                  aria-label="Instagram"
+                >
+                  <Instagram size={17} />
+                  <span>@rvsuperspecialityeyecare</span>
+                </a>
               </div>
             </div>
           </div>
